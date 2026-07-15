@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety First Apparel - Jual Alat Safety Terlengkap</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0F4C81',
+                        secondary: '#F97316',
+                        dark: '#1F2937',
+                        light: '#F3F4F6',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-dark bg-light">
+    <!-- Header & Navigasi -->
+    <header class="bg-primary text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center mb-4 md:mb-0">
+                <img src="https://via.placeholder.com/50x50?text=LOGO" alt="Logo Safety First Apparel" class="h-12 w-12 mr-3 rounded">
+                <div>
+                    <h1 class="text-xl font-bold">SAFETY FIRST APPAREL</h1>
+                    <p class="text-sm text-gray-200">Alat Safety Terlengkap & Terpercaya</p>
+                </div>
+            </div>
+            <nav class="w-full md:w-auto">
+                <ul class="flex flex-wrap justify-center gap-4 md:gap-6 font-medium">
+                    <li><a href="#beranda" class="hover:text-secondary transition-colors">Beranda</a></li>
+                    <li><a href="#tentang" class="hover:text-secondary transition-colors">Tentang Kami</a></li>
+                    <li><a href="#kategori" class="hover:text-secondary transition-colors">Kategori Produk</a></li>
+                    <li><a href="#produk" class="hover:text-secondary transition-colors">Produk Unggulan</a></li>
+                    <li><a href="#artikel" class="hover:text-secondary transition-colors">Artikel</a></li>
+                    <li><a href="#kontak" class="hover:text-secondary transition-colors">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="bg-gradient-to-r from-primary to-blue-800 text-white py-20 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-[clamp(1.8rem,4vw,3.5rem)] font-bold mb-4 text-shadow">Lindungi diri Anda dengan Alat Safety Terbaik</h2>
+            <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto">Dapatkan berbagai macam alat safety seperti helm, sarung tangan, kacamata, dan perlengkapan safety lainnya dengan kualitas terbaik dan harga terjangkau.</p>
+            <a href="#produk" class="bg-secondary hover:bg-secondary/90 text-white font-semibold py-3 px-8 rounded-full transition-all transform hover:scale-105 shadow-lg">
+                Temukan Alat Safety Anda
+            </a>
+        </div>
+    </section>
+
+    <!-- Tentang Kami -->
+    <section id="tentang" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-primary mb-2">Selamat Datang di Safety First Apparel</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto mb-6"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="order-2 md:order-1">
+                    <p class="text-gray-700 mb-4 leading-relaxed">Kami adalah penyedia alat safety terlengkap untuk kebutuhan industri Anda, tersedia berbagai macam alat safety dari aneka brand dan jenis terpercaya.</p>
+                    <p class="text-gray-700 mb-4 leading-relaxed">Safety First Apparel menjual berbagai macam alat safety seperti helm safety, sepatu safety, coverall, APAR, alat pelindung diri, dan alat safety lainnya. Semua produk kami terbagi menjadi berbagai macam jenis dan merek yang bisa Anda pilih sesuai dengan spesifikasi kebutuhan alat safety Anda.</p>
+                    <p class="text-gray-700 font-medium">Kami berkomitmen memberikan perlindungan total dengan alat safety berkualitas dan harga terjangkau.</p>
+                </div>
+                <div class="order-1 md:order-2 rounded-lg overflow-hidden shadow-xl">
+                    <img src="https://via.placeholder.com/600x400?text=Gambar+Tentang+Kami" alt="Tentang Kami" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kategori Produk -->
+    <section id="kategori" class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-primary mb-2">Kategori Produk</h2>
+                <p class="text-gray-600">Kumpulan kategori produk alat safety yang kami sediakan</p>
+                <div class="w-20 h-1 bg-secondary mx-auto mb-6"></div>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+                <a href="#" class="bg-white rounded-lg shadow-md p-6 text-center hover:shadow-xl transition-shadow hover:-translate-y-1 transform duration-300">
+                    <i class="fa fa-shoe-prints text-4xl text-primary mb-3"></i>
+                    <h3 class="font-semibold">Sepatu Safety</h3>
+                </a>
+                <a href="#" class="bg-white rounded-lg shadow-md p-6 text-center hover:shadow-xl transition-shadow hover:-translate-y-1 transform duration-300">
+                    <i class="fa fa-link text-4xl text-primary mb-3"></i>
+                    <h3 class="font-semibold">Body Harness</h3>
+                </a>
+                <a href="#" class="bg-white rounded-lg shadow-md p-6 text-center hover:shadow-xl transition-shadow hover:-translate-y-1 transform duration-300">
+                    <i class="fa fa-user-md text-4xl text-primary mb-3"></i>
+                    <h3 class="font-semibold">Wearpack / Coverall</h3>
+                </a>
+                <a href="#" class="bg-white rounded-lg shadow-md p-6 text-center hover:shadow-xl transition-shadow hover:-translate-y-1 transform duration-300">
+                    <i class="fa fa-shield text-4xl text-primary mb-3"></i>
+                    <h3 class="font-semibold">APD</h3>
+                </a>
+                <a href="#" class="bg-white rounded-lg shadow-md p-6 text-center hover:shadow-xl transition-shadow hover:-translate-y-1 transform duration-300">
+                    <i class="fa fa-helmet-safety text-4xl text-primary mb-3"></i>
+                    <h3 class="font-semibold">Helm Safety</h3>
+                </a>
+                <a href="#" class="bg-white rounded-lg shadow-md p-6 text-center hover:shadow-xl transition-shadow hover:-translate-y-1 transform duration-300">
+                    <i class="fa fa-fire-extinguisher text-4xl text-primary mb-3"></i>
+                    <h3 class="font-semibold">Alat Pemadam Kebakaran</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produk Unggulan -->
+    <section id="produk" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold text-primary mb-2">Produk Terbaik Kami</h2>
+                <p class="text-gray-600">Kumpulan katalog produk pilihan terbaik untuk kebutuhan perlengkapan Anda</p>
+                <div class="w-20 h-1 bg-secondary mx-auto mb-6"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Produk 1 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow">
+                    <img src="https://via.placeholder.com/300x250?text=MORRIS+WELDING+GLOVES" alt="MORRIS WELDING GLOVES" class="w-full h-48 object-contain bg-white p-4">
+                    <div class="p-4">
+                        <div class="text-sm text-gray-500 mb-1">Sarung Tangan Safety / MORRIS</div>
+                        <h3 class="font-bold text-lg mb-2 text-dark">MORRIS WELDING GLOVES</h3>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>• Tahan terhadap suhu tinggi</li>
+                            <li>• Bahan kulit yang lembut</li>
+                            <li>• Jahitan yang kuat</li>
+                        </ul>
+                        <span class="text-xs text-gray-400">Dipublikasikan: 1 tahun lalu</span>
+                    </div>
+                </div>
+
+                <!-- Produk 2 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow">
+                    <img src="https://via.placeholder.com/300x250?text=MORRIS+WELDING+MASK" alt="MORRIS WELDING MASK" class="w-full h-48 object-contain bg-white p-4">
+                    <div class="p-4">
+                        <div class="text-sm text-gray-500 mb-1">Masker Safety / MORRIS</div>
+                        <h3 class="font-bold text-lg mb-2 text-dark">MORRIS WELDING MASK</h3>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>• Terbuat dari bahan Polypropylene Shell</li>
+                            <li>• Dilengkapi knob ratchet penyesuaian ukuran</li>
+                            <li>• Tidak termasuk kaca lensa</li>
+                        </ul>
+                        <span class="text-xs text-gray-400">Dipublikasikan: 1 tahun lalu</span>
+                    </div>
+                </div>
+
+                <!-- Produk 3 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow">
+                    <img src="https://via.placeholder.com/300x250?text=MORRIS+SAFETY+GOGGLES" alt="MORRIS SAFETY GOGGLES" class="w-full h-48 object-contain bg-white p-4">
+                    <div class="p-4">
+                        <div class="text-sm text-gray-500 mb-1">Kacamata Safety / MORRIS</div>
+                        <h3 class="font-bold text-lg mb-2 text-dark">MORRIS SAFETY GOGGLES</h3>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>• Bingkai PVC sangat fleksibel</li>
+                            <li>• Desain mencegah masuknya air</li>
+                            <li>• Tahan gores, embun, dan goncangan</li>
+                        </ul>
+                        <span class="text-xs text-gray-400">Dipublikasikan: 1 tahun lalu</span>
+                    </div>
+                </div>
+
+                <!-- Produk 4 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow">
+                    <img src="https://via.placeholder.com/300x250?text=FULL+BODY+HARNESS+MORRIS" alt="Full Body Harness MORRIS ELITE" class="w-full h-48 object-contain bg-white p-4">
+                    <div class="p-4">
+                        <div class="text-sm text-gray-500 mb-1">Body Harness / MORRIS</div>
+                        <h3 class="font-bold text-lg mb-2 text-dark">Full Body Harness MORRIS ELITE</h3>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>• 3 Titik Pengaturan dengan Gesper Logam</li>
+                            <li>• Dorsal D Ring</li>
+                            <li>• Single Big Hook & Tool Bag</li>
+                        </ul>
+                        <span class="text-xs text-gray-400">Dipublikasikan: 1 tahun lalu</span>
+                    </div>
+                </div>
+
+                <!-- Produk 5 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow">
+                    <img src="https://via.placeholder.com/300x250?text=GOSAVE+SAFETY+LINE" alt="GOSAVE SAFETY LINE" class="w-full h-48 object-contain bg-white p-4">
+                    <div class="p-4">
+                        <div class="text-sm text-gray-500 mb-1">Tali Pengaman / GOSAVE</div>
+                        <h3 class="font-bold text-lg mb-2 text-dark">GOSAVE SAFETY LINE</h3>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>• Ukuran: 2" x 300m / 3" x 300m / 3" x 500m</li>
+                            <li>• Kualitas standar industri</li>
+                        </ul>
+                        <span class="text-xs text-gray-400">Dipublikasikan: 2 tahun lalu</span>
+                    </div>
+                </div>
+
+                <!-- Produk 6 -->
+                <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md hover:shadow-xl transition-shadow">
+                    <img src="https://via.placeholder.com/300x250?text=GOSAVE+TRAFFIC+CONE+70CM" alt="GOSAVE TRAFFIC CONE 70 CM" class="w-full h-48 object-contain bg-white p-4">
+                    <div class="p-4">
+                        <div class="text-sm text-gray-500 mb-1">Kerucut Lalu Lintas / GOSAVE</div>
+                        <h3 class="font-bold text-lg mb-2 text-dark">GOSAVE TRAFFIC CONE 70 CM</h3>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>• Ukuran: 37 x 37 x 70 cm</li>
+                            <li>• Bahan 100% PVC lunak & tahan lama</li>
+                            <li>• Scotlight terang & penahan dasar stabil</li>
+                        </ul>
+                        <span class="text-xs text-gray-400">Dipublikasikan: 2 tahun lalu</span>
+                    </div>
+                </div>
+
+                <!-- Produk 7 -->
